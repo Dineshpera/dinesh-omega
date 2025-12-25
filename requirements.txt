@@ -1,0 +1,8 @@
+streamlit>=1.40.0
+langchain
+langchain-groq
+langchain-google-genai
+python-dotenv
+groq
+SpeechRecognition
+pyttsx3
